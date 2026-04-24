@@ -6,3 +6,5 @@ name = input()
 
 # Display confirmation message
 print(f"Nice to meet you {name}")
+
+print(f"Hello, {name}")
